@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kasparro AI visibility · Review console</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">K</div>Kasparro AI visibility <small>· review console</small></div>
+      <div id="mode-pills" class="row"></div>
+      <div class="spacer"></div>
+      <a class="btn ghost sm" href="/docs" target="_blank" rel="noopener">API docs</a>
+      <button id="who" class="who" type="button" aria-label="Switch identity"></button>
+    </header>
+    <aside class="sidebar">
+      <nav class="nav" id="nav" aria-label="Sections">
+        <button data-view="overview"><span class="step">1</span>Scores &amp; coverage</button>
+        <button data-view="responses"><span class="step">2</span>Responses &amp; evidence</button>
+        <button data-view="report"><span class="step">3</span>Report &amp; review</button>
+        <button data-view="pipeline"><span class="step">+</span>Import &amp; analyse</button>
+      </nav>
+      <div>
+        <div class="side-label">Working on</div>
+        <div class="context" id="context"></div>
+      </div>
+    </aside>
+    <main class="main" id="view" tabindex="-1"></main>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="tip hidden" id="tip" role="tooltip"></div>
+  <div id="overlay"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
