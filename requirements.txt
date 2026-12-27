@@ -1,0 +1,7 @@
+# Runtime (Python 3.11 tested; 3.10+ should work)
+fastapi==0.115.14
+uvicorn==0.32.1
+pydantic==2.14.4
+httpx==0.27.2
+# Test
+pytest==8.4.2

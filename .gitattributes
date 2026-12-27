@@ -1,0 +1,16 @@
+# Normalise line endings; keep JSONL/fixture bytes exactly as recorded.
+*           text=auto eol=lf
+*.jsonl     text eol=lf
+*.json      text eol=lf
+*.py        text eol=lf diff=python
+*.md        text eol=lf
+*.sql       text eol=lf
+*.sh        text eol=lf
+*.html      text eol=lf diff=html
+*.css       text eol=lf
+*.js        text eol=lf
+
+# Recorded model outputs and generated fixtures: reviewable, but not the interesting diff.
+replay/**           linguist-generated=true
+data_synthetic/**   linguist-generated=true
+eval/results/**     linguist-generated=true

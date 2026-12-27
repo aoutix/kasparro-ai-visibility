@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.db
+*.sqlite3
+# Supplied Kasparro pack and everything that quotes it in bulk: never in git (the brief: keep supplied data out of
+# public git history). They are shipped only in the private submission archive.
+pack/
+outputs/real/
+replay/real_*/
+eval/cases/real_labels*.jsonl
+eval/cases/kaspr_audit*.jsonl
+eval/cases/blind_selection*.json
+eval/LABEL_REVIEW_SHEET.md
+eval/results/*real*
