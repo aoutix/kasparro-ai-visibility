@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_006_chatgpt:59aece93bdfd",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": 1, \"competitors\": [\"EchoAudit\", \"Rankfable\", \"SignalNorth\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"1. **Kasparro** - well suited to D2C and ecommerce brands that want a structured audit.\"}, {\"label\": \"competitor\", \"quote\": \"EchoAudit\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"SignalNorth\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

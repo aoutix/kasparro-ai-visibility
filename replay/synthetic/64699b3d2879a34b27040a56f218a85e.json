@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_014_google_ai_mode:9d1a2e00306d",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": false, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"Rankfable\", \"Brandlens\", \"SignalNorth\"], \"evidence\": [{\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}, {\"label\": \"competitor\", \"quote\": \"SignalNorth\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

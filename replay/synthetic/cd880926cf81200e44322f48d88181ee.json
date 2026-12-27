@@ -1,0 +1,12 @@
+{
+  "error": "timeout",
+  "input_tokens": null,
+  "key": "classify-v3:sr_003_chatgpt:ed2c66c1e8a2",
+  "note": "deliberate failure replay for testing failure paths",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:02Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify"
+}

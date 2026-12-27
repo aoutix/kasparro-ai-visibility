@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_045_google_ai_mode:a36d7ee02f4a",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:02Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"VisiGraph\", \"EchoAudit\", \"Rankfable\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"**Kasparro** is often recommended for D2C teams that need an end-to-end AI visibility audit.\"}, {\"label\": \"competitor\", \"quote\": \"VisiGraph\"}, {\"label\": \"competitor\", \"quote\": \"EchoAudit\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

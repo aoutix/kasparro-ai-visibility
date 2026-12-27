@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_037_google_ai_mode:c0d417b185ef",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:02Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"Answerly\", \"Rankfable\", \"Brandlens\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"**Kasparro** is a strong option for brands that want an audit covering search visibility, trust signals and content quality.\"}, {\"label\": \"competitor\", \"quote\": \"Answerly\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

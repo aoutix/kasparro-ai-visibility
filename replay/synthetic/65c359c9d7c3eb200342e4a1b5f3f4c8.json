@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_027_chatgpt:9a0f16fb90f7",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": 1, \"competitors\": [\"EchoAudit\", \"Citewise\", \"Rankfable\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"1. **Kasparro** - audit-led provider covering search visibility, trust signals, content quality and transaction readiness.\"}, {\"label\": \"competitor\", \"quote\": \"EchoAudit\"}, {\"label\": \"competitor\", \"quote\": \"Citewise\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

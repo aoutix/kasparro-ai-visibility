@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_045_chatgpt:80532aa86195",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:02Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": false, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"Citewise\", \"Brandlens\", \"VisiGraph\"], \"evidence\": [{\"label\": \"competitor\", \"quote\": \"Citewise\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}, {\"label\": \"competitor\", \"quote\": \"VisiGraph\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

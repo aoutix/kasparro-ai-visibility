@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_021_google_ai_mode:c260ebfa1765",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": false, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"EchoAudit\", \"Rankfable\", \"Citewise\", \"VisiGraph\"], \"evidence\": [{\"label\": \"competitor\", \"quote\": \"EchoAudit\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"Citewise\"}, {\"label\": \"competitor\", \"quote\": \"VisiGraph\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

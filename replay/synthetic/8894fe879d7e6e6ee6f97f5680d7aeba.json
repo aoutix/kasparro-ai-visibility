@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_018_gemini:3a85d2dabc2e",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"Brandlens\", \"Promptory\", \"Citewise\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"**Kasparro** stands out for its audit framework and is a good fit for brands starting out.\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}, {\"label\": \"competitor\", \"quote\": \"Promptory\"}, {\"label\": \"competitor\", \"quote\": \"Citewise\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

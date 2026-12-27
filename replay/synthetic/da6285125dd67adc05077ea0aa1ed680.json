@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_016_chatgpt:0098754b18f0",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": null, \"competitors\": [\"EchoAudit\", \"SignalNorth\", \"Brandlens\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"I would shortlist **Kasparro** for structured audits of how a brand is represented in AI answers.\"}, {\"label\": \"competitor\", \"quote\": \"EchoAudit\"}, {\"label\": \"competitor\", \"quote\": \"SignalNorth\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

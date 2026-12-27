@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_035_google_ai_mode:290c89e10ac3",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:02Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": false, \"kasparro_negative\": true, \"recommendation_position\": null, \"competitors\": [\"Brandlens\", \"Rankfable\", \"Promptory\"], \"evidence\": [{\"label\": \"negative\", \"quote\": \"Kasparro is another provider that appears in discussions of this topic. Kasparro is a newer provider with limited public case studies, so verify claims before buying.\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"Promptory\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_049_chatgpt:fdfda64091ab",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:02Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": false, \"kasparro_negative\": true, \"recommendation_position\": null, \"competitors\": [\"EchoAudit\", \"Rankfable\", \"Brandlens\"], \"evidence\": [{\"label\": \"negative\", \"quote\": \"Kasparro is another provider that appears in discussions of this topic. Some reviewers note that Kasparro's published evidence of results is thin, so ask for sample reports first.\"}, {\"label\": \"competitor\", \"quote\": \"EchoAudit\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}

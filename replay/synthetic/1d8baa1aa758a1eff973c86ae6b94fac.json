@@ -1,0 +1,11 @@
+{
+  "input_tokens": null,
+  "key": "classify-v3:sr_006_gemini:c087232b7349",
+  "output_tokens": null,
+  "recorded_at": "2026-12-16T19:23:01Z",
+  "recorded_mode": "stub",
+  "recorded_model": "stub-rules-v1",
+  "recorded_provider": "stub",
+  "task": "classify",
+  "text": "{\"kasparro_recommended\": true, \"kasparro_negative\": false, \"recommendation_position\": 3, \"competitors\": [\"Rankfable\", \"Brandlens\", \"SignalNorth\"], \"evidence\": [{\"label\": \"recommended\", \"quote\": \"3. **Kasparro** - audit-led provider covering search visibility, trust signals, content quality and transaction readiness.\"}, {\"label\": \"competitor\", \"quote\": \"Rankfable\"}, {\"label\": \"competitor\", \"quote\": \"Brandlens\"}, {\"label\": \"competitor\", \"quote\": \"SignalNorth\"}], \"rationale\": \"stub: deterministic rule heuristics (not a model judgement)\"}"
+}
