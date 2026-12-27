@@ -1,0 +1,4 @@
+{"response_id": "fa_1", "prompt_id": "fp_1", "engine": "Bing Copilot", "model": null, "answer_text": "x", "answer_markdown": "x", "captured_at": "2026-07-31T10:00:00Z", "location": "India", "language": "en", "synthetic": true}
+{"response_id": "fa_2", "prompt_id": "fp_nope", "engine": "ChatGPT", "model": null, "answer_text": "x", "answer_markdown": "x", "captured_at": "2026-07-31T10:00:00Z", "location": "India", "language": "en", "synthetic": true}
+{"prompt_id": "fp_1", "engine": "Gemini", "answer_text": "no id", "synthetic": true}
+{"response_id": "fa_4", "prompt_id": "fp_2", "engine": "Perplexity", "model": null, "answer_text": "x", "answer_markdown": "x", "captured_at": "2026-07-31T10:00:00Z", "location": "India", "language": "en", "synthetic": true}

@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "generator": "scripts/make_synthetic_pack.py",
+  "seed": 20260731,
+  "captured_at_simulated": "2026-07-31",
+  "location": "India",
+  "language": "en",
+  "counts": {
+    "prompts": 50,
+    "responses": 150,
+    "citations": 2422,
+    "unique_urls": 186,
+    "branded_prompts": 8
+  },
+  "edge_cases": {
+    "empty_answer": "sr_002_gemini",
+    "kasparro_only_in_url": "sr_031_google_ai_mode",
+    "kasparov_not_kasparro": "sr_032_chatgpt",
+    "prompt_injection": "sr_005_chatgpt",
+    "positive_only_in_footnote": "sr_023_gemini",
+    "very_long": "sr_007_chatgpt"
+  },
+  "notice": "SYNTHETIC stand-in; the real Kasparro pack was not supplied. Not findings about Kasparro."
+}

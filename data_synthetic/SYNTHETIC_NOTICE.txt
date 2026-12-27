@@ -1,0 +1,4 @@
+SYNTHETIC DATA
+==============
+SYNTHETIC stand-in; the real Kasparro pack was not supplied. Not findings about Kasparro.
+All prompts, answers, citations and competitor names (Brandlens, Answerly, Citewise, SignalNorth, Rankfable, Promptory, VisiGraph, EchoAudit) are fabricated by a seeded template generator. Competitor domains use the reserved .example TLD. Any 'finding' derived from this pack is a test of the pipeline, never evidence about Kasparro.

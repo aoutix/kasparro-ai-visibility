@@ -1,0 +1,7 @@
+{"citation_id": "fc_001", "response_id": "fr_1_0", "url": "https://growthledger.example/faq", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
+{"citation_id": "fc_002", "response_id": "fr_1_1", "url": "https://growthledger.example/faq", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
+{"citation_id": "fc_003", "response_id": "fr_1_2", "url": "https://growthledger.example/faq", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
+{"citation_id": "fc_004", "response_id": "fr_2_0", "url": "https://growthledger.example/faq", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
+{"citation_id": "fc_005", "response_id": "fr_2_1", "url": "https://growthledger.example/faq", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
+{"citation_id": "fc_006", "response_id": "fr_2_2", "url": "https://growthledger.example/faq", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
+{"citation_id": "fc_090", "response_id": "fr_nonexistent_response", "url": "https://growthledger.example/orphan", "title": "Example", "position": 1, "source_type": "sources_panel", "published_at": null, "synthetic": true}
