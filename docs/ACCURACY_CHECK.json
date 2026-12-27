@@ -1,0 +1,58 @@
+{
+ "check": "analyst accuracy check (manual, dated)",
+ "performed_at": "2026-12-16",
+ "performed_by": "AI coding assistant for the candidate; candidate to confirm",
+ "scope": "Material claims about Kasparro's offering that the supplied references can test. Not exhaustive; live website not consulted; cited pages not opened (citation support remains unverified).",
+ "reference": "reference/brand_snapshot.json (BRAND-SNAPSHOT-20260731, archived homepage structured data, 31 Jul 2026): 'Measure how often your brand appears inside ChatGPT, Claude, Perplexity, Gemini and Copilot'; areaServed 'Worldwide'; foundingDate '2026'. A company page shows what the company says, not independent proof.",
+ "claims": [
+  {
+   "response_id": "95f393e4-e371-4acf-8c6e-1a74bf65c045",
+   "prompt": "010",
+   "engine": "aimode",
+   "quote": "Kasparro appears to be missing major AI models like Anthropic's Claude and Google's Gemini",
+   "verdict": "contradicts_reference",
+   "note": "The dated homepage description names Claude and Gemini."
+  },
+  {
+   "response_id": "fa0dff8e-b96c-49b0-bcf3-0d410451bdf4",
+   "prompt": "006",
+   "engine": "chatgpt",
+   "quote": "I couldn't find any public documentation stating that Kasparro currently tracks **Microsoft Copilot**.",
+   "verdict": "contradicts_reference",
+   "note": "The dated homepage description names Copilot."
+  },
+  {
+   "response_id": "95a7db89-bcd6-49fa-bd03-ab098605fcc1",
+   "prompt": "010",
+   "engine": "gemini",
+   "quote": "No, **Kasparro** (an AI visibility and brand intelligence platform) is **not missing** major AI search engines like Gemini or Claude.",
+   "verdict": "consistent_with_reference",
+   "note": "Consistent; the answer's cited source is a v0.app chat page (not inspected)."
+  },
+  {
+   "response_id": "bc213889-4850-4ae2-bf8e-af1159ff6f9c",
+   "prompt": "016",
+   "engine": "chatgpt",
+   "quote": "Based on the currently available pricing information, **Kasparro's 14-day AI Revenue Diagnostic starts at ₹49,999**.",
+   "verdict": "unverified",
+   "note": "No price appears in the supplied references; the cited source (revenuepulseai.com) was not inspected."
+  },
+  {
+   "response_id": "d748ed0e-2cc5-4fc7-9a94-64811235a4c9",
+   "prompt": "016",
+   "engine": "gemini",
+   "quote": "Publicly available data regarding Kasparro focuses on its overarching software contracts—which typically span annual deal sizes averaging an ACV of roughly **$10,000 to $30,000**",
+   "verdict": "unverified",
+   "note": "No price in the supplied references; the cited source is a job listing (iimjobs.com), not inspected."
+  },
+  {
+   "response_id": "b8c771d4-1394-47bf-b185-ef294ef6d5f6",
+   "prompt": "023",
+   "engine": "chatgpt",
+   "quote": "Based on Kasparro's public website, brands from both the **United States** and **India** can sign up today.",
+   "verdict": "consistent_with_reference",
+   "note": "areaServed 'Worldwide' is consistent; sign-up availability itself is not in the references."
+  }
+ ],
+ "summary": "2 of 6 checked claims contradict Kasparro's dated self-description of engine coverage (Google AI Mode 010, ChatGPT 006); 2 price claims are unverified and sourced from third-party/job pages; 2 are consistent."
+}

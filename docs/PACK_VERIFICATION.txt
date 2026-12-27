@@ -1,0 +1,5 @@
+Official checker (pack/tools/check_pack.py), run 2026-12-16T18:47:15Z from pack/:
+Pack: Kasparro Fresher AI Engineer assignment Version: 1.0.0
+Prompts: 50 Responses: 150 Citation entries: 2439
+All declared files, checksums and core input relationships are valid.
+This checks the input pack only. It does not score your solution or verify claims in engine answers.
