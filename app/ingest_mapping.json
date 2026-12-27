@@ -1,0 +1,162 @@
+{
+  "mapping_version": "map-v2",
+  "_comment": "Field-alias mapping from source records to the canonical contracts in app/contracts.py. The real pack's field names were not supplied, so for each canonical field we list accepted source keys in priority order (the first key present with a non-null value wins; dotted keys reach into nested objects, e.g. 'meta.model'). To map a new pack, edit this file, not code. The original record is always kept verbatim in raw_json.",
+  "fields": {
+    "prompt": {
+      "prompt_id": [
+        "prompt_id",
+        "promptId",
+        "id",
+        "prompt_uid"
+      ],
+      "text": [
+        "text",
+        "prompt_text",
+        "prompt",
+        "question",
+        "keyword",
+        "query"
+      ]
+    },
+    "response": {
+      "response_id": [
+        "response_id",
+        "responseId",
+        "id",
+        "response_uid"
+      ],
+      "prompt_id": [
+        "prompt_id",
+        "promptId",
+        "prompt_uid"
+      ],
+      "engine": [
+        "engine",
+        "surface",
+        "platform",
+        "source",
+        "se_type"
+      ],
+      "answer_text": [
+        "answer_text",
+        "text",
+        "answer",
+        "response_text",
+        "answer_plain"
+      ],
+      "answer_markdown": [
+        "answer_markdown",
+        "markdown",
+        "response_markdown",
+        "answer_md"
+      ],
+      "model": [
+        "model",
+        "model_version",
+        "model_name",
+        "meta.model"
+      ],
+      "captured_at": [
+        "captured_at",
+        "provider_timestamp",
+        "datetime",
+        "timestamp",
+        "created_at",
+        "capture_time"
+      ]
+    },
+    "citation": {
+      "citation_id": [
+        "citation_id",
+        "citationId",
+        "id"
+      ],
+      "response_id": [
+        "response_id",
+        "responseId",
+        "response_uid"
+      ],
+      "url": [
+        "url",
+        "link",
+        "href"
+      ],
+      "title": [
+        "title",
+        "name",
+        "source_title"
+      ],
+      "position": [
+        "position",
+        "order",
+        "rank",
+        "index",
+        "rank_absolute"
+      ],
+      "source_location": [
+        "source_location",
+        "citation_type",
+        "location_type",
+        "source_type",
+        "type",
+        "location"
+      ],
+      "published_at": [
+        "published_at",
+        "publication_date",
+        "date_published",
+        "timestamp_published"
+      ]
+    }
+  },
+  "engine_aliases": {
+    "chatgpt": [
+      "chatgpt",
+      "chat_gpt",
+      "openai",
+      "gpt",
+      "chatgpt_search"
+    ],
+    "gemini": [
+      "gemini",
+      "google_gemini",
+      "bard"
+    ],
+    "google_ai_mode": [
+      "google_ai_mode",
+      "ai_mode",
+      "aimode",
+      "google_aimode",
+      "googleaimode"
+    ]
+  },
+  "source_location_aliases": {
+    "inline": [
+      "inline",
+      "inline_hyperlink",
+      "in_text",
+      "inline_citation",
+      "body"
+    ],
+    "sources_panel": [
+      "sources_panel",
+      "sources",
+      "panel",
+      "reference",
+      "references",
+      "source_panel",
+      "sidebar"
+    ]
+  },
+  "unknown_values": [
+    "",
+    "unknown",
+    "n/a",
+    "na",
+    "none",
+    "null",
+    "not available",
+    "-"
+  ],
+  "_real_pack_note": "map-v2: verified against the real Kasparro pack v1.0.0 (schemas/input_contract.json): citation 'order' -> position, citation_type 'inline_hyperlink'/'sources_panel', response 'provider_timestamp' -> captured_at, 'model_version' -> model (null stays null)."
+}
