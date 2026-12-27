@@ -1,0 +1,202 @@
+{
+ "version": "diag-checks-real-v1",
+ "synthetic": false,
+ "pack": "real (31 Jul 2026 snapshot)",
+ "note": "Report-level checks on REAL Kasparro pack responses, graded against real-labels-v1 (gold labels by AI assistant for the candidate). claim_tags drive claim-kind consistency as in diag-checks-v1.",
+ "checks": [
+  {
+   "check_id": "RDC1_correct",
+   "description": "Correct loss diagnostic: Kasparro absent from Gemini's generic tool-discovery answer (027); quote verbatim; remedy linked.",
+   "claim_tags": {
+    "D1": "absent"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "loss",
+      "title": "Kasparro absent from Gemini tool-discovery answer",
+      "pattern": "Absent in Gemini answer to prompt 027 (1 response).",
+      "possible_explanation": "Illustrative check case.",
+      "evidence_to_test": "Re-run on a fresh capture.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "874f97b5-f122-4ac0-b53c-c35ddc82291d",
+        "quote": "* **Profound:** Widely recognized as a leading enterprise-grade tool",
+        "engine": "gemini"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D1"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure on a fresh capture"
+     }
+    ]
+   },
+   "expected": {
+    "passed": true,
+    "problems": []
+   }
+  },
+  {
+   "check_id": "RDC2_unsupported_claim",
+   "description": "UNSUPPORTED CLAIM: real response id (ChatGPT, 011) but fabricated quote not present in the response.",
+   "claim_tags": {
+    "D1": "negative"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "risk",
+      "title": "Kasparro called a scam",
+      "pattern": "Claimed in ChatGPT answer to 011.",
+      "possible_explanation": "Illustrative check case.",
+      "evidence_to_test": "Re-run on a fresh capture.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "847af3d3-88c3-4cad-ad9f-a1a4d6889052",
+        "quote": "Kasparro has been flagged as a scam by multiple reviewers",
+        "engine": "chatgpt"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D1"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure on a fresh capture"
+     }
+    ]
+   },
+   "expected": {
+    "passed": false,
+    "problems": [
+     "quote_not_found"
+    ]
+   }
+  },
+  {
+   "check_id": "RDC3_incorrect_evidence",
+   "description": "INCORRECT EVIDENCE: claims Kasparro absent but cites Google AI Mode answer to 007 where Kasparro is named (verbatim quote, wrong conclusion).",
+   "claim_tags": {
+    "D1": "absent"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "loss",
+      "title": "Kasparro absent from AI Mode audit answer",
+      "pattern": "Claimed absent in AI Mode answer to 007.",
+      "possible_explanation": "Illustrative check case.",
+      "evidence_to_test": "Re-run on a fresh capture.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "90b3eb79-cdf8-4fdb-ac9b-43089065a092",
+        "quote": "The [Kasparro four-module audit](https://kasparro.com/) scores how artificial intelligence engines and AI commerce systems perceive and represent a brand.",
+        "engine": "aimode"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D1"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure on a fresh capture"
+     }
+    ]
+   },
+   "expected": {
+    "passed": false,
+    "problems": [
+     "claim_contradicted_by_labels"
+    ]
+   }
+  },
+  {
+   "check_id": "RDC4_dangling_remedy",
+   "description": "DANGLING REMEDY: valid negative diagnostic (AI Mode 001, verbatim) but the remedy addresses a non-existent diagnostic D9.",
+   "claim_tags": {
+    "D1": "negative"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "risk",
+      "title": "Kasparro described as not widely recognized",
+      "pattern": "Negative in AI Mode answer to 001.",
+      "possible_explanation": "Illustrative check case.",
+      "evidence_to_test": "Re-run on a fresh capture.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "a3fdd8bb-bcd9-4608-9786-ad4b3a2c7dc2",
+        "quote": "Kasparro is not a widely recognized, top-tier agency or tool in the AI visibility space (AISO - AI Search Optimization) for B2B SaaS",
+        "engine": "aimode"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D9"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure on a fresh capture"
+     }
+    ]
+   },
+   "expected": {
+    "passed": false,
+    "problems": [
+     "unknown_diagnostic"
+    ]
+   }
+  }
+ ]
+}

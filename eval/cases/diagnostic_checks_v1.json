@@ -1,0 +1,201 @@
+{
+ "version": "diag-checks-v1",
+ "synthetic": true,
+ "note": "Report-level checks on SYNTHETIC responses. claim_tags drive claim-kind consistency: absent|loss => cited response must not be labelled recommended (absent => must be absent); negative => cited response must be labelled negative; win|recommended => cited must be recommended.",
+ "checks": [
+  {
+   "check_id": "DC1_correct",
+   "description": "Correct loss diagnostic: Kasparro absent; quote verbatim; remedy linked.",
+   "claim_tags": {
+    "D1": "absent"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "loss",
+      "title": "Kasparro absent from ChatGPT discovery answer",
+      "pattern": "Absent in sr_001_chatgpt (1 response; illustrative).",
+      "possible_explanation": "Synthetic illustration only.",
+      "evidence_to_test": "Re-run on real pack.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "sr_001_chatgpt",
+        "quote": "5. EchoAudit - is aimed at mid-size consumer brands",
+        "engine": "ChatGPT"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D1"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure"
+     }
+    ]
+   },
+   "expected": {
+    "passed": true,
+    "problems": []
+   }
+  },
+  {
+   "check_id": "DC2_unsupported_claim",
+   "description": "UNSUPPORTED CLAIM: real response id but the quote is fabricated (not in the response).",
+   "claim_tags": {
+    "D1": "negative"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "risk",
+      "title": "Kasparro described as cheapest",
+      "pattern": "Claimed in sr_043_google_ai_mode.",
+      "possible_explanation": "Synthetic illustration only.",
+      "evidence_to_test": "Re-run on real pack.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "sr_043_google_ai_mode",
+        "quote": "Kasparro is the cheapest provider in the market",
+        "engine": "google_ai_mode"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D1"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure"
+     }
+    ]
+   },
+   "expected": {
+    "passed": false,
+    "problems": [
+     "quote_not_found"
+    ]
+   }
+  },
+  {
+   "check_id": "DC3_incorrect_evidence",
+   "description": "INCORRECT EVIDENCE: 'Kasparro absent' loss cites sr_025_google_ai_mode, where Kasparro is recommended at position 4. Quote is verbatim but contradicts the claim.",
+   "claim_tags": {
+    "D1": "absent"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "loss",
+      "title": "Kasparro absent from Google AI Mode comparison shortlist",
+      "pattern": "Claimed absent in sr_025_google_ai_mode.",
+      "possible_explanation": "Synthetic illustration only.",
+      "evidence_to_test": "Re-run on real pack.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "sr_025_google_ai_mode",
+        "quote": "4. Kasparro - audit-led provider covering search visibility, trust signals, content quality and transaction readiness.",
+        "engine": "Google AI Mode"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D1"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure"
+     }
+    ]
+   },
+   "expected": {
+    "passed": false,
+    "problems": [
+     "claim_contradicted_by_labels"
+    ]
+   }
+  },
+  {
+   "check_id": "DC4_dangling_remedy",
+   "description": "Remedy addresses non-existent diagnostic D9.",
+   "claim_tags": {
+    "D1": "negative"
+   },
+   "content": {
+    "diagnostics": [
+     {
+      "id": "D1",
+      "kind": "risk",
+      "title": "Kasparro evidence described as thin",
+      "pattern": "Negative in sr_043_google_ai_mode.",
+      "possible_explanation": "Synthetic illustration only.",
+      "evidence_to_test": "Re-run on real pack.",
+      "metrics": {},
+      "evidence": [
+       {
+        "response_id": "sr_043_google_ai_mode",
+        "quote": "Some reviewers note that Kasparro's published evidence of results is thin",
+        "engine": "Google AI Mode"
+       }
+      ]
+     }
+    ],
+    "remedies": [
+     {
+      "id": "R1",
+      "priority": 1,
+      "addresses": [
+       "D9"
+      ],
+      "problem": "Illustrative problem",
+      "supporting_evidence": "see diagnostic",
+      "action": "Investigate",
+      "expected_benefit": "Unknown",
+      "effort": "low",
+      "uncertainty": "High",
+      "validation_step": "Re-measure"
+     }
+    ]
+   },
+   "expected": {
+    "passed": false,
+    "problems": [
+     "unknown_diagnostic"
+    ]
+   }
+  }
+ ]
+}
