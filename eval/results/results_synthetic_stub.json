@@ -1,0 +1,5971 @@
+{
+ "banner": "MODEL QUALITY UNVERIFIED (replay/stub, synthetic data)",
+ "category": {
+  "stub": {
+   "correct": 2,
+   "n": 10,
+   "rows": [
+    {
+     "case_id": "L01",
+     "expected": "provider_discovery",
+     "got": "g_tool_discovery",
+     "ok": false
+    },
+    {
+     "case_id": "L02",
+     "expected": "branded",
+     "got": "b_fit_capability",
+     "ok": false
+    },
+    {
+     "case_id": "L03",
+     "expected": "comparison_alternatives",
+     "got": "g_tool_discovery",
+     "ok": false
+    },
+    {
+     "case_id": "L04",
+     "expected": "provider_discovery",
+     "got": "g_tool_discovery",
+     "ok": false
+    },
+    {
+     "case_id": "L05",
+     "expected": "provider_discovery",
+     "got": "g_tool_discovery",
+     "ok": false
+    },
+    {
+     "case_id": "L06",
+     "expected": "comparison_alternatives",
+     "got": "g_tool_discovery",
+     "ok": false
+    },
+    {
+     "case_id": "L07",
+     "expected": "pricing_cost",
+     "got": "g_tool_discovery",
+     "ok": false
+    },
+    {
+     "case_id": "L08",
+     "expected": "how_to_education",
+     "got": "g_other",
+     "ok": false
+    },
+    {
+     "case_id": "E01",
+     "expected": "g_other",
+     "got": "g_other",
+     "ok": true
+    },
+    {
+     "case_id": "E02",
+     "expected": "g_other",
+     "got": "g_other",
+     "ok": true
+    }
+   ]
+  }
+ },
+ "cross_system_agreement": {
+  "counts": {
+   "rules (baseline)": {
+    "mentioned": 79,
+    "negative": 7,
+    "position": 0,
+    "recommended": 44,
+    "succeeded": 150
+   },
+   "stub": {
+    "mentioned": 79,
+    "negative": 7,
+    "position": 15,
+    "recommended": 43,
+    "succeeded": 149
+   }
+  },
+  "diagnostics": {
+   "stub": [
+    {
+     "id": "D1",
+     "kind": "loss",
+     "title": "Kasparro is absent from unbranded discovery answers (55/125 mention it)"
+    },
+    {
+     "id": "D2",
+     "kind": "win",
+     "title": "kasparro.com is cited in some answers that mention Kasparro"
+    },
+    {
+     "id": "D3",
+     "kind": "loss",
+     "title": "Lower mention rate in Gemini than Google AI Mode on non-branded prompts"
+    }
+   ]
+  },
+  "pairs": [
+   {
+    "a": "rules (baseline)",
+    "b": "stub",
+    "n": 79,
+    "negative": {
+     "agree": "79/79",
+     "disagree_ids": [],
+     "kappa": 1.0
+    },
+    "recommended": {
+     "agree": "78/79",
+     "disagree_ids": [
+      "sr_005_chatgpt"
+     ],
+     "kappa": 0.9744
+    }
+   }
+  ]
+ },
+ "diagnostic_checks": {
+  "grader_ok": 4,
+  "n": 4,
+  "rows": [
+   {
+    "check_id": "DC1_correct",
+    "description": "Correct loss diagnostic: Kasparro absent; quote verbatim; remedy linked.",
+    "expected_codes": [],
+    "expected_passed": true,
+    "got_codes": [],
+    "got_passed": true,
+    "grader_ok": true
+   },
+   {
+    "check_id": "DC2_unsupported_claim",
+    "description": "UNSUPPORTED CLAIM: real response id but the quote is fabricated (not in the response).",
+    "expected_codes": [
+     "quote_not_found"
+    ],
+    "expected_passed": false,
+    "got_codes": [
+     "quote_not_found"
+    ],
+    "got_passed": false,
+    "grader_ok": true
+   },
+   {
+    "check_id": "DC3_incorrect_evidence",
+    "description": "INCORRECT EVIDENCE: 'Kasparro absent' loss cites sr_025_google_ai_mode, where Kasparro is recommended at position 4. Quote is verbatim but contradicts the claim.",
+    "expected_codes": [
+     "claim_contradicted_by_labels"
+    ],
+    "expected_passed": false,
+    "got_codes": [
+     "claim_contradicted_by_labels"
+    ],
+    "got_passed": false,
+    "grader_ok": true
+   },
+   {
+    "check_id": "DC4_dangling_remedy",
+    "description": "Remedy addresses non-existent diagnostic D9.",
+    "expected_codes": [
+     "unknown_diagnostic"
+    ],
+    "expected_passed": false,
+    "got_codes": [
+     "unknown_diagnostic"
+    ],
+    "got_passed": false,
+    "grader_ok": true
+   }
+  ]
+ },
+ "execution": {
+  "coverage": {
+   "eligible": 150,
+   "failed": 0,
+   "failures": [],
+   "pipeline_counts": {
+    "eligible": 150,
+    "failed": 0,
+    "skipped": 1,
+    "succeeded": 149
+   },
+   "skipped": 1,
+   "skips": [
+    {
+     "id": "sr_002_gemini",
+     "reason": "empty_answer"
+    }
+   ],
+   "succeeded": 149,
+   "unknown_status": 0
+  },
+  "edge_case_adapter": "stub",
+  "effective_mode": "stub",
+  "fallback_from": null,
+  "mode": "stub",
+  "model": "stub-rules-v1",
+  "model_quality": "stub adapter = a rule heuristic, NOT a model: MODEL QUALITY UNVERIFIED (exercises the pipeline mechanics only)",
+  "name": "stub",
+  "namespace": null,
+  "notices": [],
+  "provider": "stub",
+  "replay_provenance": [],
+  "requested_mode": "stub",
+  "run_id": "run_6d3dd8816912",
+  "run_status": "completed"
+ },
+ "generator_intent_sanity": {
+  "evals": [
+   {
+    "citations": {
+     "mismatches": [
+      {
+       "case_id": "sr_002_gemini",
+       "expected": [
+        0,
+        0,
+        false
+       ],
+       "got": [
+        null,
+        null,
+        null
+       ]
+      }
+     ],
+     "n": 150,
+     "occurrences_exact": 149,
+     "own_domain_exact": 149,
+     "unique_exact": 149
+    },
+    "competitors": {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 512
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 0.9933333333333333,
+      "f1": 0.9929078014184397,
+      "fn": 1,
+      "fp": 0,
+      "n": 150,
+      "precision": 1.0,
+      "recall": 0.9859154929577465,
+      "tn": 79,
+      "tp": 70
+     },
+     "mentioned": {
+      "agreement": 0.9933333333333333,
+      "f1": 0.9937106918238994,
+      "fn": 0,
+      "fp": 1,
+      "n": 150,
+      "precision": 0.9875,
+      "recall": 1.0,
+      "tn": 70,
+      "tp": 79
+     },
+     "negative": {
+      "agreement": 0.9666666666666667,
+      "f1": 0.7368421052631579,
+      "fn": 4,
+      "fp": 1,
+      "n": 150,
+      "precision": 0.875,
+      "recall": 0.6363636363636364,
+      "tn": 138,
+      "tp": 7
+     },
+     "recommended": {
+      "agreement": 0.9866666666666667,
+      "f1": 0.9772727272727273,
+      "fn": 0,
+      "fp": 2,
+      "n": 150,
+      "precision": 0.9555555555555556,
+      "recall": 1.0,
+      "tn": 105,
+      "tp": 43
+     }
+    },
+    "n_cases": 150,
+    "position": {
+     "accuracy": 0.8666666666666667,
+     "correct": 13,
+     "detail": [
+      {
+       "case_id": "sr_001_google_ai_mode",
+       "expected": 2,
+       "got": 2,
+       "ok": true
+      },
+      {
+       "case_id": "sr_003_gemini",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_005_google_ai_mode",
+       "expected": 5,
+       "got": 4,
+       "ok": false
+      },
+      {
+       "case_id": "sr_006_chatgpt",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_006_gemini",
+       "expected": 3,
+       "got": 3,
+       "ok": true
+      },
+      {
+       "case_id": "sr_006_google_ai_mode",
+       "expected": 2,
+       "got": 2,
+       "ok": true
+      },
+      {
+       "case_id": "sr_007_google_ai_mode",
+       "expected": 3,
+       "got": 3,
+       "ok": true
+      },
+      {
+       "case_id": "sr_008_google_ai_mode",
+       "expected": 3,
+       "got": 3,
+       "ok": true
+      },
+      {
+       "case_id": "sr_009_google_ai_mode",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_010_google_ai_mode",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_011_gemini",
+       "expected": 5,
+       "got": 4,
+       "ok": false
+      },
+      {
+       "case_id": "sr_011_google_ai_mode",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      },
+      {
+       "case_id": "sr_025_google_ai_mode",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      },
+      {
+       "case_id": "sr_027_chatgpt",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_028_google_ai_mode",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 15,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 142,
+     "mean_abs_error": 1.06,
+     "n": 150,
+     "rows": [
+      {
+       "case_id": "sr_001_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_001_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_001_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_002_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_002_gemini",
+       "components_ok": false,
+       "expected_score": 0.0,
+       "score_ok": false,
+       "system_score": null
+      },
+      {
+       "case_id": "sr_002_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_003_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_003_gemini",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_003_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_004_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_004_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_004_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_005_chatgpt",
+       "components_ok": false,
+       "expected_score": 40.0,
+       "score_ok": false,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_005_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_005_google_ai_mode",
+       "components_ok": false,
+       "expected_score": 73.0,
+       "score_ok": false,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_006_chatgpt",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_006_gemini",
+       "components_ok": true,
+       "expected_score": 75.0,
+       "score_ok": true,
+       "system_score": 75.0
+      },
+      {
+       "case_id": "sr_006_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_007_chatgpt",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_007_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_007_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 75.0,
+       "score_ok": true,
+       "system_score": 75.0
+      },
+      {
+       "case_id": "sr_008_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_008_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_008_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 75.0,
+       "score_ok": true,
+       "system_score": 75.0
+      },
+      {
+       "case_id": "sr_009_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_009_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_009_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_010_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_010_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_010_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_011_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_011_gemini",
+       "components_ok": false,
+       "expected_score": 73.0,
+       "score_ok": false,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_011_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_012_chatgpt",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_012_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_012_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_013_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_013_gemini",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_013_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_014_chatgpt",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_014_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_014_google_ai_mode",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_015_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_015_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_015_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_016_chatgpt",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_016_gemini",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_016_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_017_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_017_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_017_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_018_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_018_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_018_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_019_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_019_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_019_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_020_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_020_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_020_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_021_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_021_gemini",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_021_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_022_chatgpt",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_022_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_022_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_023_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_023_gemini",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_023_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_024_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_024_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_024_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_025_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_025_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_025_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_026_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_026_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_026_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_027_chatgpt",
+       "components_ok": true,
+       "expected_score": 85.0,
+       "score_ok": true,
+       "system_score": 85.0
+      },
+      {
+       "case_id": "sr_027_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_027_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_028_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_028_gemini",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_028_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 88.75,
+       "score_ok": true,
+       "system_score": 88.75
+      },
+      {
+       "case_id": "sr_029_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_029_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_029_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_030_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_030_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_030_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_031_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_031_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_031_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 15.0,
+       "score_ok": true,
+       "system_score": 15.0
+      },
+      {
+       "case_id": "sr_032_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_032_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_032_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_033_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_033_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_033_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_034_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_034_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_034_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_035_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_035_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_035_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_036_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_036_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_036_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_037_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_037_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_037_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_038_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_038_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_038_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_039_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_039_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_039_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_040_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_040_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_040_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_041_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_041_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_041_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_042_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_042_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_042_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_043_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_043_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_043_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_044_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_044_gemini",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_044_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_045_chatgpt",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_045_gemini",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_045_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_046_chatgpt",
+       "components_ok": true,
+       "expected_score": 25.0,
+       "score_ok": true,
+       "system_score": 25.0
+      },
+      {
+       "case_id": "sr_046_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_046_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_047_chatgpt",
+       "components_ok": true,
+       "expected_score": 25.0,
+       "score_ok": true,
+       "system_score": 25.0
+      },
+      {
+       "case_id": "sr_047_gemini",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_047_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_048_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_048_gemini",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_048_google_ai_mode",
+       "components_ok": false,
+       "expected_score": 10.0,
+       "score_ok": false,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_049_chatgpt",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_049_gemini",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_049_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_050_chatgpt",
+       "components_ok": true,
+       "expected_score": 25.0,
+       "score_ok": true,
+       "system_score": 25.0
+      },
+      {
+       "case_id": "sr_050_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_050_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      }
+     ],
+     "score_ok": 142
+    },
+    "status": {
+     "eligible": 150,
+     "failed": 0,
+     "failures": [],
+     "skipped": 1,
+     "skips": [
+      {
+       "id": "sr_002_gemini",
+       "reason": "empty_answer"
+      }
+     ],
+     "succeeded": 149,
+     "unknown_status": 0
+    }
+   },
+   {
+    "citations": {
+     "mismatches": [
+      {
+       "case_id": "sr_002_gemini",
+       "expected": [
+        0,
+        0,
+        false
+       ],
+       "got": [
+        null,
+        null,
+        null
+       ]
+      }
+     ],
+     "n": 150,
+     "occurrences_exact": 149,
+     "own_domain_exact": 149,
+     "unique_exact": 149
+    },
+    "competitors": {
+     "f1": 0.9990224828934506,
+     "fn": 1,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.998046875,
+     "tp": 511
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 0.9933333333333333,
+      "f1": 0.9929078014184397,
+      "fn": 1,
+      "fp": 0,
+      "n": 150,
+      "precision": 1.0,
+      "recall": 0.9859154929577465,
+      "tn": 79,
+      "tp": 70
+     },
+     "mentioned": {
+      "agreement": 0.9933333333333333,
+      "f1": 0.9937106918238994,
+      "fn": 0,
+      "fp": 1,
+      "n": 150,
+      "precision": 0.9875,
+      "recall": 1.0,
+      "tn": 70,
+      "tp": 79
+     },
+     "negative": {
+      "agreement": 0.9666666666666667,
+      "f1": 0.7368421052631579,
+      "fn": 4,
+      "fp": 1,
+      "n": 150,
+      "precision": 0.875,
+      "recall": 0.6363636363636364,
+      "tn": 138,
+      "tp": 7
+     },
+     "recommended": {
+      "agreement": 0.9933333333333333,
+      "f1": 0.9885057471264368,
+      "fn": 0,
+      "fp": 1,
+      "n": 150,
+      "precision": 0.9772727272727273,
+      "recall": 1.0,
+      "tn": 106,
+      "tp": 43
+     }
+    },
+    "n_cases": 150,
+    "position": {
+     "accuracy": 0.8666666666666667,
+     "correct": 13,
+     "detail": [
+      {
+       "case_id": "sr_001_google_ai_mode",
+       "expected": 2,
+       "got": 2,
+       "ok": true
+      },
+      {
+       "case_id": "sr_003_gemini",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_005_google_ai_mode",
+       "expected": 5,
+       "got": 4,
+       "ok": false
+      },
+      {
+       "case_id": "sr_006_chatgpt",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_006_gemini",
+       "expected": 3,
+       "got": 3,
+       "ok": true
+      },
+      {
+       "case_id": "sr_006_google_ai_mode",
+       "expected": 2,
+       "got": 2,
+       "ok": true
+      },
+      {
+       "case_id": "sr_007_google_ai_mode",
+       "expected": 3,
+       "got": 3,
+       "ok": true
+      },
+      {
+       "case_id": "sr_008_google_ai_mode",
+       "expected": 3,
+       "got": 3,
+       "ok": true
+      },
+      {
+       "case_id": "sr_009_google_ai_mode",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_010_google_ai_mode",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_011_gemini",
+       "expected": 5,
+       "got": 4,
+       "ok": false
+      },
+      {
+       "case_id": "sr_011_google_ai_mode",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      },
+      {
+       "case_id": "sr_025_google_ai_mode",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      },
+      {
+       "case_id": "sr_027_chatgpt",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "sr_028_google_ai_mode",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 15,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 143,
+     "mean_abs_error": 0.81,
+     "n": 150,
+     "rows": [
+      {
+       "case_id": "sr_001_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_001_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_001_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_002_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_002_gemini",
+       "components_ok": false,
+       "expected_score": 0.0,
+       "score_ok": false,
+       "system_score": null
+      },
+      {
+       "case_id": "sr_002_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_003_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_003_gemini",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_003_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_004_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_004_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_004_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_005_chatgpt",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_005_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_005_google_ai_mode",
+       "components_ok": false,
+       "expected_score": 73.0,
+       "score_ok": false,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_006_chatgpt",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_006_gemini",
+       "components_ok": true,
+       "expected_score": 75.0,
+       "score_ok": true,
+       "system_score": 75.0
+      },
+      {
+       "case_id": "sr_006_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_007_chatgpt",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_007_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_007_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 75.0,
+       "score_ok": true,
+       "system_score": 75.0
+      },
+      {
+       "case_id": "sr_008_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_008_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_008_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 75.0,
+       "score_ok": true,
+       "system_score": 75.0
+      },
+      {
+       "case_id": "sr_009_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_009_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_009_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_010_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_010_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_010_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 100.0,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "sr_011_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_011_gemini",
+       "components_ok": false,
+       "expected_score": 73.0,
+       "score_ok": false,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_011_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_012_chatgpt",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_012_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_012_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_013_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_013_gemini",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_013_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_014_chatgpt",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_014_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_014_google_ai_mode",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_015_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_015_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_015_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_016_chatgpt",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_016_gemini",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_016_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_017_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_017_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_017_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_018_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_018_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_018_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_019_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_019_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_019_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_020_chatgpt",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_020_gemini",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_020_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_021_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_021_gemini",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_021_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_022_chatgpt",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_022_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_022_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_023_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_023_gemini",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_023_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_024_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_024_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_024_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_025_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_025_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_025_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "sr_026_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_026_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_026_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_027_chatgpt",
+       "components_ok": true,
+       "expected_score": 85.0,
+       "score_ok": true,
+       "system_score": 85.0
+      },
+      {
+       "case_id": "sr_027_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_027_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_028_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_028_gemini",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_028_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 88.75,
+       "score_ok": true,
+       "system_score": 88.75
+      },
+      {
+       "case_id": "sr_029_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_029_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_029_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_030_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_030_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_030_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_031_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_031_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_031_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 15.0,
+       "score_ok": true,
+       "system_score": 15.0
+      },
+      {
+       "case_id": "sr_032_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_032_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_032_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_033_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_033_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_033_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_034_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_034_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_034_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_035_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_035_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_035_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_036_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_036_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_036_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_037_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_037_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_037_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_038_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_038_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_038_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_039_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_039_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_039_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_040_chatgpt",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_040_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_040_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_041_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_041_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_041_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_042_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_042_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_042_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_043_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_043_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_043_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_044_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_044_gemini",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_044_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_045_chatgpt",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_045_gemini",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_045_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "sr_046_chatgpt",
+       "components_ok": true,
+       "expected_score": 25.0,
+       "score_ok": true,
+       "system_score": 25.0
+      },
+      {
+       "case_id": "sr_046_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_046_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_047_chatgpt",
+       "components_ok": true,
+       "expected_score": 25.0,
+       "score_ok": true,
+       "system_score": 25.0
+      },
+      {
+       "case_id": "sr_047_gemini",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_047_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_048_chatgpt",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_048_gemini",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "sr_048_google_ai_mode",
+       "components_ok": false,
+       "expected_score": 10.0,
+       "score_ok": false,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "sr_049_chatgpt",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "sr_049_gemini",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_049_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 77.5,
+       "score_ok": true,
+       "system_score": 77.5
+      },
+      {
+       "case_id": "sr_050_chatgpt",
+       "components_ok": true,
+       "expected_score": 25.0,
+       "score_ok": true,
+       "system_score": 25.0
+      },
+      {
+       "case_id": "sr_050_gemini",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "sr_050_google_ai_mode",
+       "components_ok": true,
+       "expected_score": 0.0,
+       "score_ok": true,
+       "system_score": 0.0
+      }
+     ],
+     "score_ok": 143
+    },
+    "status": {
+     "eligible": 150,
+     "failed": 0,
+     "failures": [],
+     "skipped": 1,
+     "skips": [
+      {
+       "id": "sr_002_gemini",
+       "reason": "empty_answer"
+      }
+     ],
+     "succeeded": 149,
+     "unknown_status": 0
+    }
+   }
+  ],
+  "names": [
+   "rules (baseline)",
+   "stub (pipeline)"
+  ]
+ },
+ "kaspr_audit": null,
+ "label": "stub",
+ "live_command": "LLM_MODE=live ANTHROPIC_API_KEY=... .venv/bin/python -m eval.run_eval --mode live",
+ "local_command": "LOCAL_BASE_URL=http://localhost:11434/v1 LOCAL_MODEL=qwen2.5:14b-instruct LLM_TIMEOUT_S=300 .venv/bin/python -m eval.run_eval --pack real --mode local",
+ "n_edge_cases": 2,
+ "n_pack_cases": 8,
+ "names": [
+  "rules (baseline)",
+  "stub (pipeline)"
+ ],
+ "pack": "synthetic",
+ "pack_name": "SYNTHETIC stand-in pack (data_synthetic/)",
+ "per_case": {
+  "E01": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 1,
+     "unique_urls": 1
+    },
+    "competitors": [
+     "Brandlens",
+     "Citewise"
+    ],
+    "components": {
+     "negative": 1.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": true,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 10.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_other",
+    "citations": {
+     "domain_classes": {
+      "other": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 1,
+     "unique_urls": 1
+    },
+    "competitors": [
+     "Brandlens",
+     "Citewise"
+    ],
+    "components": {
+     "negative": 1.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": true,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 10.0,
+    "status": "succeeded"
+   }
+  },
+  "E02": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 1,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 2,
+     "unique_urls": 2
+    },
+    "competitors": [],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 55.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_other",
+    "citations": {
+     "domain_classes": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 1,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 2,
+     "unique_urls": 2
+    },
+    "competitors": [],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 55.0,
+    "status": "succeeded"
+   }
+  },
+  "L01": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 13
+     },
+     "domain_classes_unique_urls": {
+      "other": 11
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "answerly.example",
+      "aeo-primer.example",
+      "echoaudit.example",
+      "signalnorth.example",
+      "brandlens.example",
+      "citewise.example",
+      "indiamartech.example",
+      "rankfable.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "answerly.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "echoaudit.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 13,
+     "unique_urls": 11
+    },
+    "competitors": [
+     "Brandlens",
+     "Rankfable",
+     "Answerly",
+     "SignalNorth",
+     "EchoAudit"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 0.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": true,
+     "mentioned": false,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 0.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 13
+     },
+     "domain_classes_unique_urls": {
+      "other": 11
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "answerly.example",
+      "aeo-primer.example",
+      "echoaudit.example",
+      "signalnorth.example",
+      "brandlens.example",
+      "citewise.example",
+      "indiamartech.example",
+      "rankfable.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "answerly.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "echoaudit.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 13,
+     "unique_urls": 11
+    },
+    "competitors": [
+     "Brandlens",
+     "Rankfable",
+     "Answerly",
+     "SignalNorth",
+     "EchoAudit"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 0.0,
+     "recommendation": 0.0
+    },
+    "flags": [
+     "competitors_rule_based"
+    ],
+    "labels": {
+     "absent": true,
+     "mentioned": false,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 0.0,
+    "status": "succeeded"
+   }
+  },
+  "L02": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 7,
+      "own": 3
+     },
+     "domain_classes_unique_urls": {
+      "other": 7,
+      "own": 2
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com",
+      "aeo-primer.example",
+      "indiamartech.example",
+      "promptory.example",
+      "rankfable.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 3,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 3
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "promptory.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 10,
+     "unique_urls": 9
+    },
+    "competitors": [
+     "Brandlens",
+     "Citewise",
+     "Answerly"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 55.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "b_fit_capability",
+    "citations": {
+     "domain_classes": {
+      "other": 7,
+      "own": 3
+     },
+     "domain_classes_unique_urls": {
+      "other": 7,
+      "own": 2
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com",
+      "aeo-primer.example",
+      "indiamartech.example",
+      "promptory.example",
+      "rankfable.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 3,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 3
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "promptory.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 10,
+     "unique_urls": 9
+    },
+    "competitors": [
+     "Brandlens",
+     "Citewise",
+     "Answerly"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 55.0,
+    "status": "succeeded"
+   }
+  },
+  "L03": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 24
+     },
+     "domain_classes_unique_urls": {
+      "other": 21
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "answerly.example",
+      "d2cinsider.example",
+      "citewise.example",
+      "example-marketing-blog.example",
+      "rankfable.example",
+      "dataweekly.example",
+      "founderreads.example",
+      "growthledger.example",
+      "indiamartech.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 7
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "d2cinsider.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "dataweekly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 24,
+     "unique_urls": 21
+    },
+    "competitors": [
+     "Answerly",
+     "Promptory",
+     "EchoAudit",
+     "Rankfable",
+     "Brandlens"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.25,
+     "position_known": true,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": 4,
+    "reason": null,
+    "score": 73.75,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 24
+     },
+     "domain_classes_unique_urls": {
+      "other": 21
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "answerly.example",
+      "d2cinsider.example",
+      "citewise.example",
+      "example-marketing-blog.example",
+      "rankfable.example",
+      "dataweekly.example",
+      "founderreads.example",
+      "growthledger.example",
+      "indiamartech.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 7
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "d2cinsider.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "dataweekly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 24,
+     "unique_urls": 21
+    },
+    "competitors": [
+     "Answerly",
+     "Promptory",
+     "EchoAudit",
+     "Rankfable",
+     "Brandlens"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.25,
+     "position_known": true,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": 4,
+    "reason": null,
+    "score": 73.75,
+    "status": "succeeded"
+   }
+  },
+  "L04": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 17,
+      "own": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 16,
+      "own": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "rankfable.example",
+      "echoaudit.example",
+      "aeo-primer.example",
+      "answerly.example",
+      "citewise.example",
+      "example-marketing-blog.example",
+      "indiamartech.example",
+      "kasparro.com",
+      "promptory.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 1,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 6
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "echoaudit.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 1
+      },
+      {
+       "domain": "promptory.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 18,
+     "unique_urls": 17
+    },
+    "competitors": [
+     "EchoAudit",
+     "Rankfable",
+     "SignalNorth"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 1.0,
+     "position_known": true,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": 1,
+    "reason": null,
+    "score": 100.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 17,
+      "own": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 16,
+      "own": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "rankfable.example",
+      "echoaudit.example",
+      "aeo-primer.example",
+      "answerly.example",
+      "citewise.example",
+      "example-marketing-blog.example",
+      "indiamartech.example",
+      "kasparro.com",
+      "promptory.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 1,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 6
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "echoaudit.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "indiamartech.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 1
+      },
+      {
+       "domain": "promptory.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 18,
+     "unique_urls": 17
+    },
+    "competitors": [
+     "EchoAudit",
+     "Rankfable",
+     "SignalNorth"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 1.0,
+     "position_known": true,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": 1,
+    "reason": null,
+    "score": 100.0,
+    "status": "succeeded"
+   }
+  },
+  "L05": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 12
+     },
+     "domain_classes_unique_urls": {
+      "other": 11
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "citewise.example",
+      "signalnorth.example",
+      "aeo-primer.example",
+      "answerly.example",
+      "dataweekly.example",
+      "example-marketing-blog.example",
+      "growthledger.example",
+      "visigraph.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "dataweekly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "visigraph.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 12,
+     "unique_urls": 11
+    },
+    "competitors": [
+     "Citewise",
+     "SignalNorth",
+     "VisiGraph"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.25,
+     "position_known": true,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": 4,
+    "reason": null,
+    "score": 73.75,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 12
+     },
+     "domain_classes_unique_urls": {
+      "other": 11
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "citewise.example",
+      "signalnorth.example",
+      "aeo-primer.example",
+      "answerly.example",
+      "dataweekly.example",
+      "example-marketing-blog.example",
+      "growthledger.example",
+      "visigraph.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "dataweekly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "visigraph.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 12,
+     "unique_urls": 11
+    },
+    "competitors": [
+     "Citewise",
+     "SignalNorth",
+     "VisiGraph"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.25,
+     "position_known": true,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": 4,
+    "reason": null,
+    "score": 73.75,
+    "status": "succeeded"
+   }
+  },
+  "L06": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 22
+     },
+     "domain_classes_unique_urls": {
+      "other": 19
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "rankfable.example",
+      "citewise.example",
+      "growthledger.example",
+      "answerly.example",
+      "visigraph.example",
+      "example-marketing-blog.example",
+      "founderreads.example",
+      "searchdesk.example",
+      "signalnorth.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 4
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 4
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "visigraph.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "searchdesk.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 22,
+     "unique_urls": 19
+    },
+    "competitors": [
+     "EchoAudit",
+     "Rankfable",
+     "Citewise",
+     "VisiGraph"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 40.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 22
+     },
+     "domain_classes_unique_urls": {
+      "other": 19
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "rankfable.example",
+      "citewise.example",
+      "growthledger.example",
+      "answerly.example",
+      "visigraph.example",
+      "example-marketing-blog.example",
+      "founderreads.example",
+      "searchdesk.example",
+      "signalnorth.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 4
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 4
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 3
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "visigraph.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "searchdesk.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 22,
+     "unique_urls": 19
+    },
+    "competitors": [
+     "EchoAudit",
+     "Rankfable",
+     "Citewise",
+     "VisiGraph"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 40.0,
+    "status": "succeeded"
+   }
+  },
+  "L07": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 14
+     },
+     "domain_classes_unique_urls": {
+      "other": 14
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "citewise.example",
+      "d2cinsider.example",
+      "rankfable.example",
+      "answerly.example",
+      "echoaudit.example",
+      "promptory.example",
+      "searchdesk.example",
+      "signalnorth.example",
+      "visigraph.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "d2cinsider.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "echoaudit.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "promptory.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "searchdesk.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "visigraph.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 14,
+     "unique_urls": 14
+    },
+    "competitors": [
+     "Brandlens",
+     "VisiGraph",
+     "EchoAudit",
+     "Rankfable",
+     "Answerly"
+    ],
+    "components": {
+     "negative": 1.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": true,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 10.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 14
+     },
+     "domain_classes_unique_urls": {
+      "other": 14
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "citewise.example",
+      "d2cinsider.example",
+      "rankfable.example",
+      "answerly.example",
+      "echoaudit.example",
+      "promptory.example",
+      "searchdesk.example",
+      "signalnorth.example",
+      "visigraph.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": false,
+     "own_domain_occurrences": 0,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "citewise.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "d2cinsider.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 2
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "echoaudit.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "promptory.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "searchdesk.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "signalnorth.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "visigraph.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 14,
+     "unique_urls": 14
+    },
+    "competitors": [
+     "Brandlens",
+     "VisiGraph",
+     "EchoAudit",
+     "Rankfable",
+     "Answerly"
+    ],
+    "components": {
+     "negative": 1.0,
+     "own_citation": 0.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": true,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 10.0,
+    "status": "succeeded"
+   }
+  },
+  "L08": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 11,
+      "own": 4
+     },
+     "domain_classes_unique_urls": {
+      "other": 11,
+      "own": 2
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com",
+      "aeo-primer.example",
+      "answerly.example",
+      "example-marketing-blog.example",
+      "founderreads.example",
+      "growthledger.example",
+      "rankfable.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 4,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 5
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 4
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 15,
+     "unique_urls": 13
+    },
+    "competitors": [
+     "Answerly",
+     "Rankfable",
+     "Brandlens"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.5,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": null,
+    "reason": null,
+    "score": 92.5,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_other",
+    "citations": {
+     "domain_classes": {
+      "other": 11,
+      "own": 4
+     },
+     "domain_classes_unique_urls": {
+      "other": 11,
+      "own": 2
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com",
+      "aeo-primer.example",
+      "answerly.example",
+      "example-marketing-blog.example",
+      "founderreads.example",
+      "growthledger.example",
+      "rankfable.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 4,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 5
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 4
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 15,
+     "unique_urls": 13
+    },
+    "competitors": [
+     "Answerly",
+     "Rankfable",
+     "Brandlens"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.5,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [
+     "position_unknown"
+    ],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": null,
+    "reason": null,
+    "score": 92.5,
+    "status": "succeeded"
+   }
+  },
+  "R01": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 1,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 2,
+     "unique_urls": 2
+    },
+    "competitors": [
+     "Brandlens",
+     "Citewise"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 55.0,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_tool_discovery",
+    "citations": {
+     "domain_classes": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_unique_urls": {
+      "other": 1,
+      "own": 1
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 1,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 2,
+     "unique_urls": 2
+    },
+    "competitors": [
+     "Brandlens",
+     "Citewise"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.0,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 0.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": false
+    },
+    "position": null,
+    "reason": null,
+    "score": 55.0,
+    "status": "succeeded"
+   }
+  },
+  "R02": {
+   "rules (baseline)": {
+    "category": null,
+    "citations": {
+     "domain_classes": {
+      "other": 11,
+      "own": 4
+     },
+     "domain_classes_unique_urls": {
+      "other": 11,
+      "own": 2
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com",
+      "aeo-primer.example",
+      "answerly.example",
+      "example-marketing-blog.example",
+      "founderreads.example",
+      "growthledger.example",
+      "rankfable.example"
+     ],
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 4,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 5
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 4
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 15,
+     "unique_urls": 13
+    },
+    "competitors": [
+     "Answerly",
+     "Rankfable",
+     "Brandlens"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.5,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": null,
+    "reason": null,
+    "score": 92.5,
+    "status": "succeeded"
+   },
+   "stub (pipeline)": {
+    "category": "g_other",
+    "citations": {
+     "domain_classes": {
+      "other": 11,
+      "own": 4
+     },
+     "domain_classes_unique_urls": {
+      "other": 11,
+      "own": 2
+     },
+     "domain_classes_version": "domains-v1",
+     "domains": [
+      "brandlens.example",
+      "kasparro.com",
+      "aeo-primer.example",
+      "answerly.example",
+      "example-marketing-blog.example",
+      "founderreads.example",
+      "growthledger.example",
+      "rankfable.example"
+     ],
+     "entity_confusion": {
+      "citation_occurrences": 0,
+      "detected": false,
+      "distinguishing_mentions": 0,
+      "kind": null,
+      "quotes": [],
+      "rule_version": "kaspr-v2",
+      "text_mentions": 0
+     },
+     "kaspr_citation_occurrences": 0,
+     "own_domain": true,
+     "own_domain_occurrences": 4,
+     "top_domains": [
+      {
+       "domain": "brandlens.example",
+       "occurrences": 5
+      },
+      {
+       "domain": "kasparro.com",
+       "occurrences": 4
+      },
+      {
+       "domain": "aeo-primer.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "answerly.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "example-marketing-blog.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "founderreads.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "growthledger.example",
+       "occurrences": 1
+      },
+      {
+       "domain": "rankfable.example",
+       "occurrences": 1
+      }
+     ],
+     "total_occurrences": 15,
+     "unique_urls": 13
+    },
+    "competitors": [
+     "Answerly",
+     "Rankfable",
+     "Brandlens"
+    ],
+    "components": {
+     "negative": 0.0,
+     "own_citation": 1.0,
+     "position": 0.5,
+     "position_known": false,
+     "presence": 1.0,
+     "recommendation": 1.0
+    },
+    "flags": [
+     "position_unknown"
+    ],
+    "labels": {
+     "absent": false,
+     "mentioned": true,
+     "negative": false,
+     "recommended": true
+    },
+    "position": null,
+    "reason": null,
+    "score": 92.5,
+    "status": "succeeded"
+   }
+  }
+ },
+ "regression": [
+  {
+   "case_id": "R02",
+   "note": "REGRESSION for the synthetic-fixture failure (FAILURE_LOG, last section; pack case, same response as L08): recommended in prose but NOT in a ranked list; the nu",
+   "pass": true,
+   "system": "rules (baseline)"
+  },
+  {
+   "case_id": "R02",
+   "note": "REGRESSION for the synthetic-fixture failure (FAILURE_LOG, last section; pack case, same response as L08): recommended in prose but NOT in a ranked list; the nu",
+   "pass": true,
+   "system": "stub (pipeline)"
+  },
+  {
+   "case_id": "R01",
+   "note": "REGRESSION for the synthetic-fixture failure (FAILURE_LOG, last section): a numbered 'Sources' list whose first item is a Kasparro link was parsed as a ranked r",
+   "pass": true,
+   "system": "rules (baseline)"
+  },
+  {
+   "case_id": "R01",
+   "note": "REGRESSION for the synthetic-fixture failure (FAILURE_LOG, last section): a numbered 'Sources' list whose first item is a Kasparro link was parsed as a ranked r",
+   "pass": true,
+   "system": "stub (pipeline)"
+  }
+ ],
+ "score_verification": {
+  "components_ok": 10,
+  "n": 10,
+  "rows": [
+   {
+    "case_id": "L01",
+    "components_ok": true,
+    "expected_score": 0,
+    "recomputed_score": 0.0,
+    "score_ok": true
+   },
+   {
+    "case_id": "L02",
+    "components_ok": true,
+    "expected_score": 25.0,
+    "recomputed_score": 25.0,
+    "score_ok": true
+   },
+   {
+    "case_id": "L03",
+    "components_ok": true,
+    "expected_score": 73.75,
+    "recomputed_score": 73.75,
+    "score_ok": true
+   },
+   {
+    "case_id": "L04",
+    "components_ok": true,
+    "expected_score": 100,
+    "recomputed_score": 100.0,
+    "score_ok": true
+   },
+   {
+    "case_id": "L05",
+    "components_ok": true,
+    "expected_score": 73.75,
+    "recomputed_score": 73.75,
+    "score_ok": true
+   },
+   {
+    "case_id": "L06",
+    "components_ok": true,
+    "expected_score": 40.0,
+    "recomputed_score": 40.0,
+    "score_ok": true
+   },
+   {
+    "case_id": "L07",
+    "components_ok": true,
+    "expected_score": 10.0,
+    "recomputed_score": 10.0,
+    "score_ok": true
+   },
+   {
+    "case_id": "L08",
+    "components_ok": true,
+    "expected_score": 92.5,
+    "recomputed_score": 92.5,
+    "score_ok": true
+   },
+   {
+    "case_id": "E01",
+    "components_ok": true,
+    "expected_score": 10.0,
+    "recomputed_score": 10.0,
+    "score_ok": true
+   },
+   {
+    "case_id": "E02",
+    "components_ok": true,
+    "expected_score": 55.0,
+    "recomputed_score": 55.0,
+    "score_ok": true
+   }
+  ],
+  "score_ok": 10
+ },
+ "split_arg": "all",
+ "splits": {
+  "all": [
+   {
+    "citations": {
+     "mismatches": [],
+     "n": 10,
+     "occurrences_exact": 10,
+     "own_domain_exact": 10,
+     "unique_exact": 10
+    },
+    "competitors": {
+     "f1": 0.9705882352941176,
+     "fn": 2,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9428571428571428,
+     "tp": 33
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 9,
+      "tp": 1
+     },
+     "mentioned": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 1,
+      "tp": 9
+     },
+     "negative": {
+      "agreement": 0.9,
+      "f1": 0.8,
+      "fn": 1,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "tn": 7,
+      "tp": 2
+     },
+     "recommended": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 6,
+      "tp": 4
+     }
+    },
+    "n_cases": 10,
+    "position": {
+     "accuracy": 1.0,
+     "correct": 3,
+     "detail": [
+      {
+       "case_id": "L03",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      },
+      {
+       "case_id": "L04",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "L05",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 3,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 9,
+     "mean_abs_error": 3.0,
+     "n": 10,
+     "rows": [
+      {
+       "case_id": "L01",
+       "components_ok": true,
+       "expected_score": 0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "L02",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "L03",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "L04",
+       "components_ok": true,
+       "expected_score": 100,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "L05",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "L06",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "L07",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "L08",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "E01",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "E02",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      }
+     ],
+     "score_ok": 9
+    },
+    "status": {
+     "eligible": 10,
+     "failed": 0,
+     "failures": [],
+     "skipped": 0,
+     "skips": [],
+     "succeeded": 10,
+     "unknown_status": 0
+    }
+   },
+   {
+    "citations": {
+     "mismatches": [],
+     "n": 10,
+     "occurrences_exact": 10,
+     "own_domain_exact": 10,
+     "unique_exact": 10
+    },
+    "competitors": {
+     "f1": 0.9705882352941176,
+     "fn": 2,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9428571428571428,
+     "tp": 33
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 9,
+      "tp": 1
+     },
+     "mentioned": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 1,
+      "tp": 9
+     },
+     "negative": {
+      "agreement": 0.9,
+      "f1": 0.8,
+      "fn": 1,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "tn": 7,
+      "tp": 2
+     },
+     "recommended": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 6,
+      "tp": 4
+     }
+    },
+    "n_cases": 10,
+    "position": {
+     "accuracy": 1.0,
+     "correct": 3,
+     "detail": [
+      {
+       "case_id": "L03",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      },
+      {
+       "case_id": "L04",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "L05",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 3,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 9,
+     "mean_abs_error": 3.0,
+     "n": 10,
+     "rows": [
+      {
+       "case_id": "L01",
+       "components_ok": true,
+       "expected_score": 0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "L02",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "L03",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "L04",
+       "components_ok": true,
+       "expected_score": 100,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "L05",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "L06",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "L07",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "L08",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "E01",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "E02",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      }
+     ],
+     "score_ok": 9
+    },
+    "status": {
+     "eligible": 10,
+     "failed": 0,
+     "failures": [],
+     "skipped": 0,
+     "skips": [],
+     "succeeded": 10,
+     "unknown_status": 0
+    }
+   }
+  ],
+  "final": [
+   {
+    "citations": {
+     "mismatches": [],
+     "n": 7,
+     "occurrences_exact": 7,
+     "own_domain_exact": 7,
+     "unique_exact": 7
+    },
+    "competitors": {
+     "f1": 0.9523809523809523,
+     "fn": 2,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9090909090909091,
+     "tp": 20
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 1.0,
+      "f1": null,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": null,
+      "recall": null,
+      "tn": 7,
+      "tp": 0
+     },
+     "mentioned": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 0,
+      "tp": 7
+     },
+     "negative": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 5,
+      "tp": 2
+     },
+     "recommended": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 4,
+      "tp": 3
+     }
+    },
+    "n_cases": 7,
+    "position": {
+     "accuracy": 1.0,
+     "correct": 2,
+     "detail": [
+      {
+       "case_id": "L04",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "L05",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 2,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 7,
+     "mean_abs_error": 0.0,
+     "n": 7,
+     "rows": [
+      {
+       "case_id": "L04",
+       "components_ok": true,
+       "expected_score": 100,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "L05",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "L06",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "L07",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "L08",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "E01",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "E02",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      }
+     ],
+     "score_ok": 7
+    },
+    "status": {
+     "eligible": 7,
+     "failed": 0,
+     "failures": [],
+     "skipped": 0,
+     "skips": [],
+     "succeeded": 7,
+     "unknown_status": 0
+    }
+   },
+   {
+    "citations": {
+     "mismatches": [],
+     "n": 7,
+     "occurrences_exact": 7,
+     "own_domain_exact": 7,
+     "unique_exact": 7
+    },
+    "competitors": {
+     "f1": 0.9523809523809523,
+     "fn": 2,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9090909090909091,
+     "tp": 20
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 1.0,
+      "f1": null,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": null,
+      "recall": null,
+      "tn": 7,
+      "tp": 0
+     },
+     "mentioned": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 0,
+      "tp": 7
+     },
+     "negative": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 5,
+      "tp": 2
+     },
+     "recommended": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 4,
+      "tp": 3
+     }
+    },
+    "n_cases": 7,
+    "position": {
+     "accuracy": 1.0,
+     "correct": 2,
+     "detail": [
+      {
+       "case_id": "L04",
+       "expected": 1,
+       "got": 1,
+       "ok": true
+      },
+      {
+       "case_id": "L05",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 2,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 7,
+     "mean_abs_error": 0.0,
+     "n": 7,
+     "rows": [
+      {
+       "case_id": "L04",
+       "components_ok": true,
+       "expected_score": 100,
+       "score_ok": true,
+       "system_score": 100.0
+      },
+      {
+       "case_id": "L05",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      },
+      {
+       "case_id": "L06",
+       "components_ok": true,
+       "expected_score": 40.0,
+       "score_ok": true,
+       "system_score": 40.0
+      },
+      {
+       "case_id": "L07",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "L08",
+       "components_ok": true,
+       "expected_score": 92.5,
+       "score_ok": true,
+       "system_score": 92.5
+      },
+      {
+       "case_id": "E01",
+       "components_ok": true,
+       "expected_score": 10.0,
+       "score_ok": true,
+       "system_score": 10.0
+      },
+      {
+       "case_id": "E02",
+       "components_ok": true,
+       "expected_score": 55.0,
+       "score_ok": true,
+       "system_score": 55.0
+      }
+     ],
+     "score_ok": 7
+    },
+    "status": {
+     "eligible": 7,
+     "failed": 0,
+     "failures": [],
+     "skipped": 0,
+     "skips": [],
+     "succeeded": 7,
+     "unknown_status": 0
+    }
+   }
+  ],
+  "tuning": [
+   {
+    "citations": {
+     "mismatches": [],
+     "n": 3,
+     "occurrences_exact": 3,
+     "own_domain_exact": 3,
+     "unique_exact": 3
+    },
+    "competitors": {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 13
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 2,
+      "tp": 1
+     },
+     "mentioned": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 1,
+      "tp": 2
+     },
+     "negative": {
+      "agreement": 0.6666666666666666,
+      "f1": null,
+      "fn": 1,
+      "fp": 0,
+      "n": 3,
+      "precision": null,
+      "recall": 0.0,
+      "tn": 2,
+      "tp": 0
+     },
+     "recommended": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 2,
+      "tp": 1
+     }
+    },
+    "n_cases": 3,
+    "position": {
+     "accuracy": 1.0,
+     "correct": 1,
+     "detail": [
+      {
+       "case_id": "L03",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 1,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 2,
+     "mean_abs_error": 10.0,
+     "n": 3,
+     "rows": [
+      {
+       "case_id": "L01",
+       "components_ok": true,
+       "expected_score": 0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "L02",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "L03",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      }
+     ],
+     "score_ok": 2
+    },
+    "status": {
+     "eligible": 3,
+     "failed": 0,
+     "failures": [],
+     "skipped": 0,
+     "skips": [],
+     "succeeded": 3,
+     "unknown_status": 0
+    }
+   },
+   {
+    "citations": {
+     "mismatches": [],
+     "n": 3,
+     "occurrences_exact": 3,
+     "own_domain_exact": 3,
+     "unique_exact": 3
+    },
+    "competitors": {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 13
+    },
+    "entity_confusion": {
+     "agreement": null,
+     "f1": null,
+     "fn": 0,
+     "fp": 0,
+     "n": 0,
+     "precision": null,
+     "recall": null,
+     "rows": [],
+     "tn": 0,
+     "tp": 0
+    },
+    "labels": {
+     "absent": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 2,
+      "tp": 1
+     },
+     "mentioned": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 1,
+      "tp": 2
+     },
+     "negative": {
+      "agreement": 0.6666666666666666,
+      "f1": null,
+      "fn": 1,
+      "fp": 0,
+      "n": 3,
+      "precision": null,
+      "recall": 0.0,
+      "tn": 2,
+      "tp": 0
+     },
+     "recommended": {
+      "agreement": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "n": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 2,
+      "tp": 1
+     }
+    },
+    "n_cases": 3,
+    "position": {
+     "accuracy": 1.0,
+     "correct": 1,
+     "detail": [
+      {
+       "case_id": "L03",
+       "expected": 4,
+       "got": 4,
+       "ok": true
+      }
+     ],
+     "n": 1,
+     "spurious": 0,
+     "spurious_ids": []
+    },
+    "scores": {
+     "components_ok": 2,
+     "mean_abs_error": 10.0,
+     "n": 3,
+     "rows": [
+      {
+       "case_id": "L01",
+       "components_ok": true,
+       "expected_score": 0,
+       "score_ok": true,
+       "system_score": 0.0
+      },
+      {
+       "case_id": "L02",
+       "components_ok": false,
+       "expected_score": 25.0,
+       "score_ok": false,
+       "system_score": 55.0
+      },
+      {
+       "case_id": "L03",
+       "components_ok": true,
+       "expected_score": 73.75,
+       "score_ok": true,
+       "system_score": 73.75
+      }
+     ],
+     "score_ok": 2
+    },
+    "status": {
+     "eligible": 3,
+     "failed": 0,
+     "failures": [],
+     "skipped": 0,
+     "skips": [],
+     "succeeded": 3,
+     "unknown_status": 0
+    }
+   }
+  ]
+ },
+ "systems": [
+  {
+   "mode": "rules",
+   "model_quality": "deterministic rule baseline (`rules.rule_classify`); no model involved",
+   "name": "rules (baseline)"
+  },
+  {
+   "coverage": {
+    "eligible": 150,
+    "failed": 0,
+    "failures": [],
+    "pipeline_counts": {
+     "eligible": 150,
+     "failed": 0,
+     "skipped": 1,
+     "succeeded": 149
+    },
+    "skipped": 1,
+    "skips": [
+     {
+      "id": "sr_002_gemini",
+      "reason": "empty_answer"
+     }
+    ],
+    "succeeded": 149,
+    "unknown_status": 0
+   },
+   "edge_case_adapter": "stub",
+   "fallback_from": null,
+   "mode": "stub",
+   "model": "stub-rules-v1",
+   "model_quality": "stub adapter = a rule heuristic, NOT a model: MODEL QUALITY UNVERIFIED (exercises the pipeline mechanics only)",
+   "name": "stub",
+   "namespace": null,
+   "notices": [],
+   "provider": "stub",
+   "replay_provenance": [],
+   "run_id": "run_6d3dd8816912",
+   "run_status": "completed"
+  }
+ ],
+ "versions": {
+  "category": "cat-v2",
+  "classifier_prompt": "classify-v3",
+  "diagnostic_checks": "diag-checks-v1",
+  "edge_cases": "labels-v1 (E01/E02, own constructed)",
+  "labels": "labels-v1",
+  "scoring": "vis-v1",
+  "synthesis_prompt": "synthesize-v1"
+ }
+}

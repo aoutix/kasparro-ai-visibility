@@ -1,0 +1,19 @@
+{
+  "note": "Before-fix evidence for eval/FAILURE_LOG.md #1, captured in the build session on 2026-12-16 (~17:40 UTC) by running classify_response with LLM_MODE=local on one real response, before classify-v2 existed. Copied from the printed result and trace (raw output excerpt was truncated at print time).",
+  "response_id": "0f217f49-ee02-44ea-853d-61fbcc7a9895",
+  "prompt_id": "kasparro:ai_shortlisting:003",
+  "engine": "chatgpt",
+  "prompt_version": "classify-v1",
+  "execution_mode": "local",
+  "provider": "openai_compat",
+  "model": "qwen2.5:7b-instruct",
+  "latency_ms": 20906,
+  "input_tokens": 1494,
+  "output_tokens": 180,
+  "status": "succeeded",
+  "labels": {"absent": false, "mentioned": true, "recommended": false, "negative": false},
+  "competitors": ["Profound", "Genezio"],
+  "raw_output_excerpt": "{\n  \"kasparro_recommended\": false,\n  \"kasparro_negative\": false,\n  \"recommendation_position\": null,\n  \"competitors\": [\"Profound\", \"Gen",
+  "expected_by_hand_label_RL02": {"recommended": false, "negative": true, "competitors": ["Profound"]},
+  "verbatim_answer_sentence": "If your primary goal is **tracking how Claude recommends B2B software brands**, I would lean toward **Profound** over Kasparro."
+}
